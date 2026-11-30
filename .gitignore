@@ -1,0 +1,5 @@
+target/
+.bank-demo/
+*.log
+.vscode/*.local.json
+*_Presentation_Starter.pptx
